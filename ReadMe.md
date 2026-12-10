@@ -1,5 +1,6 @@
 # 💫 About Me:
-I'm a final year computer science student with experience in website and desktop native application development.
+I'm a computer science student with experience in software development, data engineering and cloud administration.
+Currently pursuing the HashiCorp Certified: Terraform Associate (004) certification.
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alexangelo-andrews-8a40062a0/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:alexangeloandrews@gmail.com) 
